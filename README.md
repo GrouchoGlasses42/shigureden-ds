@@ -44,9 +44,9 @@ The patch operates only with this ROM:
 
    | Property | Value |
    | --- | --- |
-   | Size | 56,436,328 bytes |
-   | CRC32 | `F7D05A80` |
-   | SHA-1 | `8950670225e6efba00d9b1d63ac3ccd658f96326` |
+   | Size | 56,437,352 bytes |
+   | CRC32 | `405B051C` |
+   | SHA-1 | `baf46f17fc2a42feda9023d325b8801818a8a311` |
 
 If the values are different, your ROM is not the correct version. Use a ROM
 that has the values in the first table.
@@ -75,7 +75,7 @@ that has the values in the first table.
 
 ## Status
 
-This is version 0.9. All game modes are in English. We did not play all of the
+This is version 0.9.1. All game modes are in English. We did not play all of the
 modes from start to end, so errors are possible.
 
 If you find an error or a Japanese text, open an
